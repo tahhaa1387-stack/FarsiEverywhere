@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Farsi Everywhere</string>
+    <string name="accessibility_description">Reads accessible interface text to translate it into Persian.</string>
+</resources>
